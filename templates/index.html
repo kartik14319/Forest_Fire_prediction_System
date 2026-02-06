@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    background-color: #121212;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 150px;
+}
+
+button {
+    padding: 12px 30px;
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    
+    border-radius: 8px; 
+    
+    transition: all 0.3s ease;
+}
+
+
+button:hover {
+    background-color: #e68a00; 
+    transform: translateY(-2px); 
+    box-shadow: 0 5px 15px rgba(255, 152, 0, 0.4); 
+}
+
+
+button:active {
+    transform: translateY(0);
+}
+</style>
+</head>
+<body>
+    <h1>Forest Fire Prediction System</h1>
+    <form action="{{ url_for('predict_datapoint') }}" method="get">
+        <button type="submit">Start Prediction</button>
+    </form>
+</body>
+</html>
